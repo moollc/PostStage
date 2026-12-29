@@ -28,12 +28,12 @@ After `npm i`, `node scripts/verify-workspace.mjs` should exit 0; a local `node_
 
 - One canvas: idea cards + the stage card (the post)
 - Platform switcher: X, Instagram, TikTok, YouTube, LinkedIn, Facebook
-- Inspector: structure jobs, marketability checks, expected interactions, monetization, Herdr agent dock
+- Inspector: structure jobs, marketability checks, expected interactions, monetization, Herdr assistant dock
 - Drafts stay in the browser (localStorage). No account required.
 
-## Agent dock
+## Assistant dock
 
-The agent dock talks to Herdr running locally on this machine only — the launcher's `/api/agents` route shells out to `herdr` on localhost, and the server itself listens on `127.0.0.1`, not a public address. It is not a hosted or public API, and there is no remote agent access. If Herdr is not running, the rest of the dashboard still works.
+The assistant dock talks to Herdr running locally on this machine only. The launcher's `/api/agents` route shells out to `herdr` on localhost, and the server itself listens on `127.0.0.1`, not a public address. It is not a hosted or public API, and there is no remote assistant access. If Herdr is not running, the rest of the dashboard still works.
 
 ## Optional Rust scorer
 
